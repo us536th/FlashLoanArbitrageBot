@@ -1,0 +1,6 @@
+web3
+requests
+python-dotenv
+eth_account
+flask
+flask_socketio
